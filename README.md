@@ -1,5 +1,11 @@
 # Lab-06: Operación Montepinar: Gestión de Accesos Privilegiados (PAM)
 
+## Resumen
+
+- **Problema:** Cualquiera podía acabar con privilegios elevados sin justificación ni fecha de fin.
+- **Solución:** Simulación en PowerShell de un flujo PAM: solicitud, validación, aprobación, activación temporal y registro de eventos.
+- **Resultado:** De 7 solicitudes de prueba, el script marcó 3 como no autorizables por duración excesiva, falta de justificación y cuenta inactiva. La única activación caducó en la fecha prevista.
+- **Límites:** Trabaja con ficheros CSV. No concede ni retira privilegios reales.
 
 ## 1. Descripción del proyecto
 
